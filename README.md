@@ -47,7 +47,7 @@ The project-id that should be used. **Required** unless `LOCIZE_PROJECTID` (or `
 
 ### `clean`
 
-**Optional** Removes all local files by removing the whole folder (default: false).
+**Optional** Removes the language folders or files the path-mask wrote into path; dot entries stay. Refused when path is the working directory or a git repository root, unless path-mask starts with a folder (default: false).
 
 ### `unpublished`
 
