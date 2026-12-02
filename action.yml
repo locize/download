@@ -40,6 +40,9 @@ inputs:
   path-mask:
     description: 'This will define the folder and file structure; do not add a file extension (default: {{language}}/{{namespace}})'
     required: false
+  reference-language-path-mask:
+    description: 'The path mask of the reference language when its files have no language code, used instead of path-mask for that language; do not add a file extension, e.g. values/{{namespace}} for Android or {{namespace}} for Java and .NET (default: the reference language uses path-mask)'
+    required: false
   clean:
     description: 'Removes the language folders or files the path-mask wrote into path; dot entries stay. Refused when path is the working directory or a git repository root, unless path-mask starts with a folder (default: false)'
     required: false
@@ -72,6 +75,7 @@ runs:
         INPUT_SKIP_EMPTY: ${{ inputs.skip-empty }}
         INPUT_LANGUAGE_FOLDER_PREFIX: ${{ inputs.language-folder-prefix }}
         INPUT_PATH_MASK: ${{ inputs.path-mask }}
+        INPUT_REFERENCE_LANGUAGE_PATH_MASK: ${{ inputs.reference-language-path-mask }}
         INPUT_CLEAN: ${{ inputs.clean }}
         INPUT_UNPUBLISHED: ${{ inputs.unpublished }}
         INPUT_API_KEY: ${{ inputs.api-key }}

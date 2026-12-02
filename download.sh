@@ -36,6 +36,10 @@ if [ ! -z "$INPUT_PATH_MASK" ]; then
   COMMAND="$COMMAND --path-mask $INPUT_PATH_MASK"
 fi
 
+if [ ! -z "$INPUT_REFERENCE_LANGUAGE_PATH_MASK" ]; then
+  COMMAND="$COMMAND --reference-language-path-mask $INPUT_REFERENCE_LANGUAGE_PATH_MASK"
+fi
+
 if [ ! -z "$INPUT_CLEAN" ]; then
   COMMAND="$COMMAND --clean $INPUT_CLEAN"
 fi

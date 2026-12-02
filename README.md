@@ -43,7 +43,11 @@ The project-id that should be used. **Required** unless `LOCIZE_PROJECTID` (or `
 
 ### `path-mask`
 
-**Optional** This will define the folder and file structure; do not add a file extension (default: {{language}}/{{namespace}}).
+**Optional** This will define the folder and file structure; do not add a file extension (default: {{language}}/{{namespace}}). Quote a mask that starts with `{{` in the workflow file.
+
+### `reference-language-path-mask`
+
+**Optional** The path mask of the reference language when its files have no language code, used instead of path-mask for that language; do not add a file extension, e.g. values/{{namespace}} for Android or {{namespace}} for Java and .NET (default: the reference language uses path-mask). Quote a mask that starts with `{{` in the workflow file. Requires locize-cli >= 12.13 (installed automatically).
 
 ### `clean`
 
